@@ -1,0 +1,7 @@
+{
+  "name": "Ứng dụng Chấm điểm 5S",
+  "description": "Một ứng dụng web để quản lý và thực hiện đánh giá 5S trong môi trường bệnh viện hoặc doanh nghiệp. Cho phép người đánh giá chấm điểm theo checklist và người quản lý xem báo cáo.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
